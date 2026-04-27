@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dharamveer Singh | Cyber Safety</title>
+  <meta name="description" content="Cyber safety tips for students – password safety, phishing awareness, safe browsing, and more." />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ── NAV ── -->
+  <nav>
+    <div class="nav-logo">&lt;<span>Dharamveer </span>/&gt;</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="cyber.html" class="active">Cyber Safety</a></li>
+      <li><a href="app.html">App Idea</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════
+     PAGE – CYBER SAFETY
+  ══════════════════════════════════ -->
+  <div class="page active" id="cyber">
+    <div class="section">
+      <div class="section-head">
+        <div class="section-label">// cybersecurity_awareness</div>
+        <h2 class="section-title">Cyber Safety Tips for Students</h2>
+      </div>
+
+      <div class="cyber-hero">
+        <h2>🛡 Stay Safe in the Digital World</h2>
+        <p>
+          As students, we spend most of our time online — studying, socializing, and building projects.
+          Understanding basic cybersecurity is not optional; it's a life skill in 2025.
+          This section covers the most critical threats you'll face and how to protect yourself.
+        </p>
+      </div>
+
+      <div class="cyber-grid">
+
+        <div class="cyber-card">
+          <div class="threat-badge threat-high">HIGH RISK</div>
+          <div class="cyber-card-icon">🔑</div>
+          <h4>Password Safety</h4>
+          <ul>
+            <li>Use at least 12 characters with mixed symbols</li>
+            <li>Never reuse the same password across sites</li>
+            <li>Use a password manager (Bitwarden, 1Password)</li>
+            <li>Enable Two-Factor Authentication everywhere</li>
+            <li>Change passwords every 3–6 months</li>
+          </ul>
+        </div>
+
+        <div class="cyber-card">
+          <div class="threat-badge threat-high">HIGH RISK</div>
+          <div class="cyber-card-icon">🎣</div>
+          <h4>Phishing Awareness</h4>
+          <ul>
+            <li>Check sender email — fake domains look similar</li>
+            <li>Never click suspicious links in emails/SMS</li>
+            <li>Banks &amp; colleges NEVER ask for passwords</li>
+            <li>Hover over links to preview before clicking</li>
+            <li>Report phishing emails to your IT department</li>
+          </ul>
+        </div>
+
+        <div class="cyber-card">
+          <div class="threat-badge threat-med">MEDIUM RISK</div>
+          <div class="cyber-card-icon">🌐</div>
+          <h4>Safe Browsing</h4>
+          <ul>
+            <li>Always look for HTTPS (padlock icon) in URL</li>
+            <li>Avoid downloading from unknown sources</li>
+            <li>Use a VPN on public Wi-Fi (cafes, airports)</li>
+            <li>Keep your browser and OS updated</li>
+            <li>Disable auto-save passwords on shared computers</li>
+          </ul>
+        </div>
+
+        <div class="cyber-card">
+          <div class="threat-badge threat-med">MEDIUM RISK</div>
+          <div class="cyber-card-icon">📱</div>
+          <h4>Social Media Privacy</h4>
+          <ul>
+            <li>Set profiles to "Friends Only" or private</li>
+            <li>Don't share your phone, address, or location</li>
+            <li>Review app permissions regularly</li>
+            <li>Avoid accepting requests from strangers</li>
+            <li>Think before posting — it's permanent online</li>
+          </ul>
+        </div>
+
+        <div class="cyber-card">
+          <div class="threat-badge threat-high">HIGH RISK</div>
+          <div class="cyber-card-icon">💬</div>
+          <h4>OTP &amp; Scam Awareness</h4>
+          <ul>
+            <li>NEVER share OTP with anyone — ever</li>
+            <li>Banks will never ask for OTP on calls</li>
+            <li>Beware of "you won a prize" messages</li>
+            <li>Verify payment requests via a callback</li>
+            <li>Report scams to cybercrime.gov.in</li>
+          </ul>
+        </div>
+
+        <div class="cyber-card">
+          <div class="threat-badge threat-low">BEST PRACTICE</div>
+          <div class="cyber-card-icon">💾</div>
+          <h4>Data Backup &amp; Device Safety</h4>
+          <ul>
+            <li>Back up important files to cloud + external drive</li>
+            <li>Lock your screen when leaving your laptop</li>
+            <li>Encrypt sensitive files before sharing</li>
+            <li>Install reputable antivirus software</li>
+            <li>Wipe data before selling old devices</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Mini Quiz -->
+      <div class="quiz-card">
+        <h3>🎯 Quick Cyber Quiz — Test Your Knowledge</h3>
+        <p class="quiz-q" id="qText">Q: An email says "Your bank account is blocked. Click here to verify." What should
+          you do?</p>
+        <div class="quiz-options" id="qOptions">
+          <button class="quiz-opt" onclick="checkAnswer(this, false)">A) Click the link immediately to fix the
+            issue</button>
+          <button class="quiz-opt" onclick="checkAnswer(this, true)">B) Do NOT click — call your bank directly</button>
+          <button class="quiz-opt" onclick="checkAnswer(this, false)">C) Reply to the email with your account
+            details</button>
+          <button class="quiz-opt" onclick="checkAnswer(this, false)">D) Forward it to a friend to handle</button>
+        </div>
+        <div class="quiz-result" id="qResult"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    Built with ❤ by <span>Dharamveer Singh Gawaliya</span> · NIMS University · Digital Profile Ecosystem Assignment
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

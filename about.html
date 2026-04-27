@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dharamveer Singh | About Me</title>
+  <meta name="description" content="Learn about Dharamveer Singh – education, projects, achievements, skills, and goals." />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ── NAV ── -->
+  <nav>
+    <div class="nav-logo">&lt;<span>Dharamveer </span>/&gt;</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="cyber.html">Cyber Safety</a></li>
+      <li><a href="app.html">App Idea</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════
+     PAGE – ABOUT ME
+  ══════════════════════════════════ -->
+  <div class="page active" id="about">
+    <div class="section">
+      <div class="section-head">
+        <div class="section-label">// who_am_i</div>
+        <h2 class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-hero">
+        <div>
+          <h3 class="about-intro-name">Dharamveer Singh</h3>
+          <p class="about-intro-meta">B.Tech Computer Science &amp; Engineering</p>
+          <p class="about-intro-meta">NIMS University, Jaipur, Rajasthan</p>
+          <div class="about-intro-badges">
+            <span class="threat-badge threat-low">3rd Year</span>
+            <span class="threat-badge threat-med">AI/ML</span>
+            <span class="threat-badge threat-tech">Full-Stack</span>
+          </div>
+        </div>
+
+        <div class="about-photo-shell">
+          <img class="about-photo" src="profile.jpeg" alt="Portrait of Dharamveer Singh"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="about-photo-fallback">DS</div>
+        </div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>🎓 Education</h3>
+          <p>Currently pursuing B.Tech in Computer Science at NIMS University, Jaipur. Strong foundation in Data
+            Structures &amp; Algorithms, Machine Learning, and Deep Learning through coursework and hands-on projects.
+          </p>
+        </div>
+        <div class="about-card">
+          <h3>💻 Projects</h3>
+          <p>Built a RAG-based geocoding app with LangChain &amp; Gemini, a satellite pass-prediction dashboard using
+            Skyfield, and a Digital Twins research project aggregating public data with AI entity detection.</p>
+        </div>
+        <div class="about-card">
+          <h3>🏆 Achievements</h3>
+          <p>Solved 625+ problems on LeetCode. Selected for the internal Smart India Hackathon with an AI-powered alumni
+            networking platform. Published two SDXL LoRA models on Hugging Face.</p>
+        </div>
+        <div class="about-card">
+          <h3>🚀 Goals</h3>
+          <p>Building a GPT-like LLM from scratch, a custom C++ compiler, and a production-ready MERN alumni platform.
+            Exploring Mamba SSMs and diffusion models for research work.</p>
+        </div>
+      </div>
+
+      <div class="stat-row">
+        <div class="stat">
+          <div class="stat-num">625+</div>
+          <div class="stat-label">LeetCode Solved</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3rd</div>
+          <div class="stat-label">Year B.Tech</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">5+</div>
+          <div class="stat-label">Projects Built</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">HF Models</div>
+        </div>
+      </div>
+
+      <div style="margin-top:2rem;">
+        <div class="section-label" style="margin-bottom:1rem;">// technical_skills</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Data Structures &amp; Algorithms</span><span>90%</span></div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width:90%"></div>
+          </div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Machine Learning / Deep Learning</span><span>80%</span></div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width:80%"></div>
+          </div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Full-Stack (MERN)</span><span>75%</span></div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width:75%"></div>
+          </div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Python / LangChain / RAG</span><span>85%</span></div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width:85%"></div>
+          </div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>C++ / Competitive Programming</span><span>78%</span></div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width:78%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    Built with ❤ by <span>Dharamveer Singh Gawaliya</span> · NIMS University · Digital Profile Ecosystem Assignment
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

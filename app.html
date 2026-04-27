@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dharamveer Singh | App Idea – StudySync AI</title>
+  <meta name="description" content="StudySync AI – an AI-powered study companion app concept by Dharamveer Singh." />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ── NAV ── -->
+  <nav>
+    <div class="nav-logo">&lt;<span>Dharamveer </span>/&gt;</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="cyber.html">Cyber Safety</a></li>
+      <li><a href="app.html" class="active">App Idea</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════
+     PAGE – APP IDEA
+  ══════════════════════════════════ -->
+  <div class="page active" id="app">
+    <div class="section">
+      <div class="section-head">
+        <div class="section-label">// app_development_idea</div>
+        <h2 class="section-title">App Concept: StudySync AI</h2>
+      </div>
+
+      <div class="app-mockup">
+
+        <!-- Phone Mockup -->
+        <div>
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <div class="ps-header">StudySync AI ✦</div>
+              <div class="ps-body">
+                <div class="ps-logo">🧠</div>
+                <div class="ps-app-name">StudySync AI</div>
+                <div class="ps-tagline">Your AI-powered study companion</div>
+                <div class="ps-card">
+                  <span class="ps-card-icon">📅</span>
+                  <div class="ps-card-text"><b>AI Study Plan</b>Personalized for you</div>
+                </div>
+                <div class="ps-card">
+                  <span class="ps-card-icon">🤖</span>
+                  <div class="ps-card-text"><b>Doubt Solver</b>Ask anything, instantly</div>
+                </div>
+                <div class="ps-card">
+                  <span class="ps-card-icon">📊</span>
+                  <div class="ps-card-text"><b>Progress Tracker</b>Visual analytics</div>
+                </div>
+                <div class="ps-card">
+                  <span class="ps-card-icon">👥</span>
+                  <div class="ps-card-text"><b>Study Groups</b>Collaborate live</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Details -->
+        <div class="app-details">
+
+          <div class="app-info-card">
+            <h4>App Name</h4>
+            <p style="font-family:var(--font-display); font-size:1.4rem; font-weight:800; color:var(--accent);">
+              StudySync AI 🧠</p>
+          </div>
+
+          <div class="app-info-card">
+            <h4>Purpose</h4>
+            <p>
+              An AI-powered mobile study companion that helps college students organize their learning,
+              solve doubts instantly using an LLM, and collaborate with peers — all in one app.
+              Designed to reduce "study procrastination" and improve academic performance.
+            </p>
+          </div>
+
+          <div class="app-info-card">
+            <h4>Target Users</h4>
+            <div class="tag-row">
+              <span class="tag">College Students</span>
+              <span class="tag">Competitive Exam Aspirants</span>
+              <span class="tag">School Students (11–12)</span>
+              <span class="tag">Self-learners</span>
+            </div>
+          </div>
+
+          <div class="app-info-card">
+            <h4>3 Main Features</h4>
+            <ul class="feature-list">
+              <li>
+                <span class="feature-num">01</span>
+                <div>
+                  <strong>AI Doubt Solver</strong> — Chat with an embedded LLM to get instant step-by-step explanations
+                  for any subject — Math, Physics, CS, or general topics.
+                </div>
+              </li>
+              <li>
+                <span class="feature-num">02</span>
+                <div>
+                  <strong>Smart Study Planner</strong> — Auto-generates a personalized daily study schedule based on
+                  your syllabus, deadlines, and performance history using ML.
+                </div>
+              </li>
+              <li>
+                <span class="feature-num">03</span>
+                <div>
+                  <strong>Live Study Rooms</strong> — Create or join virtual study groups with real-time collaborative
+                  notes, timers (Pomodoro), and shared resource boards.
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="app-info-card">
+            <h4>Optional Build Tool</h4>
+            <p>
+              Can be prototyped using <strong style="color:var(--accent)">MIT App Inventor</strong> or <strong
+                style="color:var(--accent)">FlutterFlow</strong>.
+              Production version: Flutter frontend + FastAPI backend + Gemini API for LLM features.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    Built with ❤ by <span>Dharamveer Singh Gawaliya</span> · NIMS University · Digital Profile Ecosystem Assignment
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
